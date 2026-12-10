@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Heart, Flower2 } from 'lucide-react'
+import { Heart } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 
 interface LoadingScreenProps {
@@ -35,7 +35,7 @@ export default function LoadingScreen({ onComplete, progress }: LoadingScreenPro
         <div className="w-16 h-16 rounded-full bg-white border border-[#E8D4B8] shadow-sm flex items-center justify-center">
           <Heart className="w-7 h-7 text-[#D99AA8] fill-[#D99AA8]/20 animate-pulse" />
         </div>
-        <Flower2 className="absolute -top-1 -right-1 w-4 h-4 text-[#E8D4B8] animate-bounce" />
+        <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
       </div>
 
       {/* Recipient Title */}

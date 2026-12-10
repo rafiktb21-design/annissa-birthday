@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { websiteConfig } from '../data/websiteConfig'
 import type { MemoryItem } from '../data/websiteConfig'
-import { Flower2, Heart, X, Cake, Flame, Mic, MicOff, Wind, ChevronLeft, ChevronRight } from 'lucide-react'
+import { Heart, X, Cake, Flame, Mic, MicOff, Wind, ChevronLeft, ChevronRight } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import RomanticHandwrittenLetter from './RomanticHandwrittenLetter'
 
@@ -95,11 +95,11 @@ export default function CinematicOverlays({
             transition={{ duration: 1.2, ease: 'easeOut' }}
             className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/70 border border-[#F8B8CC]/60 backdrop-blur-md mb-6 shadow-lg shadow-[#E989AC]/15"
           >
-            <Flower2 className="w-4 h-4 text-[#F5D58A] animate-spin" style={{ animationDuration: '6s' }} />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
             <span className="font-vibes text-2xl md:text-3xl text-[#E989AC]">
               {websiteConfig.introTitle}
             </span>
-            <Flower2 className="w-4 h-4 text-[#F5D58A] animate-spin" style={{ animationDuration: '6s' }} />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
           </motion.div>
 
           {/* Name: ANISSA NUR FADILAH */}
@@ -135,9 +135,9 @@ export default function CinematicOverlays({
               boxShadow: '0 10px 30px rgba(233, 137, 172, 0.35)',
             }}
           >
-            <Flower2 className="w-4 h-4 text-[#E989AC]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
             <span className="relative z-10 font-bold tracking-widest text-[#381827]">START OUR JOURNEY</span>
-            <Flower2 className="w-4 h-4 text-[#E989AC]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
           </motion.button>
 
           <div className="mt-8 flex items-center justify-center gap-2 text-[#704856]/80 text-xs font-poppins font-medium">
@@ -234,7 +234,7 @@ export default function CinematicOverlays({
                 </>
               ) : (
                 <>
-                  <Flower2 className="w-4 h-4 text-[#D9B77E] animate-spin" />
+                  <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
                   <span>Relight Candles 🔥</span>
                 </>
               )}
@@ -500,9 +500,9 @@ export default function CinematicOverlays({
               boxShadow: '0 10px 30px rgba(233, 137, 172, 0.4)',
             }}
           >
-            <Flower2 className="w-4 h-4 text-[#E989AC]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
             <span className="relative z-10 font-bold">{websiteConfig.replayButtonText}</span>
-            <Flower2 className="w-4 h-4 text-[#E989AC]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
           </button>
         </div>
       </div>

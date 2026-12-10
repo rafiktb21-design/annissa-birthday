@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useMemo } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
-import { X, RotateCcw, ArrowRight, Heart, Flower2, Feather } from 'lucide-react'
+import { X, RotateCcw, ArrowRight, Heart, Feather } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 import { audio } from '../utils/audio'
 
@@ -266,7 +266,7 @@ export default function RomanticHandwrittenLetter({
             }}
             className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-gradient-to-r from-[#8D1938] via-[#B65C83] to-[#8D1938] hover:from-[#6B1229] hover:to-[#8D1938] text-[#FFF4E4] font-poppins text-xs tracking-widest uppercase font-semibold shadow-xl shadow-[#8D1938]/30 border border-[#D6B16E]/50 transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer"
           >
-            <Flower2 className="w-3.5 h-3.5 text-[#D6B16E]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
             <span>See Birthday Surprise</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </button>

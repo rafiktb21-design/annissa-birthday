@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Lock, KeyRound, Flower2, Heart, Check, X, ArrowRight, Music } from 'lucide-react'
+import { Lock, KeyRound, Heart, Check, X, ArrowRight, Music } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 import { useCountdown } from '../hooks/useCountdown'
 import { audio } from '../utils/audio'
@@ -172,11 +172,11 @@ export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenPro
             transition={{ delay: 0.3, duration: 0.8 }}
             className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#F7DCE5]/70 border border-[#D8B77E]/60 text-[#674A49] shadow-xs"
           >
-            <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
             <span className="font-quicksand text-xs font-bold tracking-[0.2em] uppercase">
               COUNTING DOWN
             </span>
-            <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
           </motion.div>
         </div>
 

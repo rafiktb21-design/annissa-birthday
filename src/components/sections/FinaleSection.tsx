@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { Environment, Float } from '@react-three/drei'
 import * as THREE from 'three'
-import { RotateCcw, Heart, Flower2 } from 'lucide-react'
+import { RotateCcw, Heart } from 'lucide-react'
 import { websiteConfig } from '../../data/websiteConfig'
 import { audio } from '../../utils/audio'
 
@@ -159,7 +159,7 @@ export default function FinaleSection({ onReplay }: FinaleSectionProps) {
         >
           <RotateCcw className="w-3.5 h-3.5 text-[#D99AA8]" />
           <span>Replay Journey</span>
-          <Flower2 className="w-3.5 h-3.5 text-[#E8D4B8]" />
+          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
         </motion.button>
       </div>
     </section>

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Volume2, VolumeX, Flower2, Menu, X } from 'lucide-react'
+import { Volume2, VolumeX, Menu, X } from 'lucide-react'
 import { audio } from '../../utils/audio'
 import { websiteConfig } from '../../data/websiteConfig'
 
@@ -58,7 +58,7 @@ export default function NavigationHeader({ onNavigate }: NavigationHeaderProps) 
           aria-label="Scroll to top"
         >
           <div className="w-8 h-8 rounded-full bg-white border border-[#E8D4B8] flex items-center justify-center text-[#D99AA8] shadow-xs group-hover:scale-105 transition-transform">
-            <Flower2 className="w-4 h-4" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
           </div>
           <div>
             <span className="font-playfair text-base sm:text-lg font-medium text-[#49372F] tracking-tight block leading-tight">

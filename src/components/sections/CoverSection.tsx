@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { Environment, Float } from '@react-three/drei'
 import * as THREE from 'three'
-import { Flower2, ArrowDown } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import { audio } from '../../utils/audio'
 
 function CoverBackground3D() {
@@ -92,11 +92,11 @@ export default function CoverSection({ onOpenGift }: CoverSectionProps) {
           transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
           className="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-white/80 border border-[#E8D4B8] shadow-sm backdrop-blur-md mb-8"
         >
-          <Flower2 className="w-3.5 h-3.5 text-[#D99AA8]" />
+          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
           <span className="font-poppins text-xs uppercase tracking-[0.25em] text-[#49372F] font-semibold">
             Special Birthday Edition
           </span>
-          <Flower2 className="w-3.5 h-3.5 text-[#D99AA8]" />
+          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
         </motion.div>
 
         {/* Refined Editorial Title: A Little World Made for You */}

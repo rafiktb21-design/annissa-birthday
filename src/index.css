@@ -98,6 +98,17 @@
   color: #674A49;
 }
 
+.birthday-hat-icon {
+  display: inline-block;
+  animation: birthdayHatWiggle 2.8s ease-in-out infinite;
+  transform-origin: 50% 85%;
+}
+
+@keyframes birthdayHatWiggle {
+  0%, 100% { transform: rotate(-5deg) translateY(0); }
+  50% { transform: rotate(5deg) translateY(-2px); }
+}
+
 /* Subtle gentle animations */
 @keyframes floatGentle {
   0%, 100% { transform: translateY(0px) rotate(0deg); }
