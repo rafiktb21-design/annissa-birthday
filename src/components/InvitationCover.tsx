@@ -11,6 +11,7 @@ interface InvitationCoverProps {
 
 export default function InvitationCover({ isOpen, onOpen }: InvitationCoverProps) {
   const [isOpening, setIsOpening] = useState(false)
+  const [showTransition, setShowTransition] = useState(false)
   const cfg = websiteConfig.cover
 
   const handleOpenClick = () => {
@@ -19,15 +20,87 @@ export default function InvitationCover({ isOpen, onOpen }: InvitationCoverProps
     audio.playSealBreak()
     audio.startBGM()
 
+    // Show the hat transition animation
+    setShowTransition(true)
+
+    // After animation completes, open the invitation
     setTimeout(() => {
+      setShowTransition(false)
       onOpen()
-    }, 900)
+    }, 2200)
   }
 
   if (isOpen) return null
 
   return (
-    <AnimatePresence>
+    <>
+      {/* Birthday Hat Transition Animation Overlay */}
+      <AnimatePresence>
+        {showTransition && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-[#FFF9F5] pointer-events-none"
+          >
+            <motion.img
+              src="/assets/decorations/birthday-hat-sticker.png"
+              alt=""
+              initial={{ 
+                y: '100vh', 
+                scale: 0.3, 
+                rotate: -20,
+                opacity: 0 
+              }}
+              animate={{ 
+                y: ['100vh', '0vh', '-20vh', '-100vh'],
+                scale: [0.3, 1.2, 1.5, 0.8],
+                rotate: [-20, 10, -5, 15],
+                opacity: [0, 1, 1, 0],
+              }}
+              transition={{ 
+                duration: 2,
+                ease: [0.22, 1, 0.36, 1],
+                times: [0, 0.35, 0.55, 1]
+              }}
+              className="w-48 h-48 sm:w-64 sm:h-64 object-contain drop-shadow-2xl"
+              style={{
+                filter: 'drop-shadow(0 20px 40px rgba(201, 130, 153, 0.4))'
+              }}
+            />
+            {/* Sparkle particles during transition */}
+            {Array.from({ length: 12 }).map((_, i) => (
+              <motion.div
+                key={i}
+                initial={{ 
+                  x: '50vw', 
+                  y: '50vh', 
+                  scale: 0, 
+                  opacity: 0 
+                }}
+                animate={{ 
+                  x: `${50 + (i - 6) * 15}vw`,
+                  y: `${50 + (i % 3 - 1) * 20}vh`,
+                  scale: [0, 1, 0],
+                  opacity: [0, 0.8, 0],
+                  rotate: 360
+                }}
+                transition={{ 
+                  duration: 1.5, 
+                  delay: 0.3 + i * 0.05,
+                  ease: 'easeOut'
+                }}
+                className="absolute w-3 h-3 rounded-full"
+                style={{
+                  background: ['#EFAEBF', '#F6C6B3', '#D8B77E', '#C98299', '#F7DCE5'][i % 5],
+                }}
+              />
+            ))}
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      <AnimatePresence>
       <motion.div
         key="invitation-cover"
         initial={{ opacity: 1 }}
@@ -201,6 +274,7 @@ export default function InvitationCover({ isOpen, onOpen }: InvitationCoverProps
           </div>
         </motion.div>
       </motion.div>
-    </AnimatePresence>
+      </AnimatePresence>
+    </>
   )
 }
