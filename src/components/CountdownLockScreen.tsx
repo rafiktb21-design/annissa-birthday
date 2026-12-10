@@ -127,7 +127,7 @@ export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenPro
         initial={{ scale: 0.94, opacity: 0, y: 20 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
         transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-        className="relative w-full max-w-[420px] rounded-3xl bg-[#FFFDFB] shadow-2xl shadow-[#674A49]/15 border border-[#D8B77E]/40 overflow-hidden p-6 sm:p-8 text-center flex flex-col items-center justify-between min-h-[580px] sm:min-h-[640px]"
+        className="relative w-full max-w-[520px] rounded-3xl bg-[#FFFDFB] shadow-2xl shadow-[#674A49]/15 border border-[#D8B77E]/40 overflow-hidden p-4 sm:p-8 text-center flex flex-col items-center justify-between min-h-[calc(100dvh-2rem)] sm:min-h-[640px]"
         style={{
           backgroundImage: 'radial-gradient(#F7DCE5 0.75px, transparent 0.75px)',
           backgroundSize: '16px 16px',
@@ -202,7 +202,7 @@ export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenPro
           </p>
 
           {/* 4 Compact Countdown Cards */}
-          <div className="w-full grid grid-cols-4 gap-2 sm:gap-2.5 max-w-[320px] mx-auto my-2">
+          <div className="w-full grid grid-cols-4 gap-2 sm:gap-2.5 max-w-[380px] mx-auto my-2">
             {units.map((unit) => (
               <div
                 key={unit.label}
@@ -211,7 +211,7 @@ export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenPro
                 <span className="font-playfair text-2xl sm:text-3xl font-bold text-[#674A49] leading-tight">
                   {String(unit.val).padStart(2, '0')}
                 </span>
-                <span className="font-quicksand text-[10px] font-bold text-[#C98299] uppercase tracking-wider mt-0.5">
+                <span className="font-quicksand text-[9px] sm:text-[10px] font-bold text-[#C98299] uppercase tracking-wider mt-0.5">
                   {unit.label}
                 </span>
                 <span className="font-dmsans text-[8px] text-[#594745]/50">
