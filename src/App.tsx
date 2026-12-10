@@ -160,16 +160,13 @@ export default function App() {
             {/* SECTION 6 — THE BIRTHDAY CELEBRATION */}
             <CelebrationSection />
 
-            {/* SECTION 7 — BIRTHDAY MOMENTS */}
-            <BirthdayMoments />
-
-            {/* SECTION 8 — A LITTLE SURPRISE */}
+            {/* SECTION 7 — A LITTLE SURPRISE */}
             <SurpriseGift />
 
-            {/* SECTION 9 — BIRTHDAY WISHES GUESTBOOK */}
+            {/* SECTION 8 — BIRTHDAY WISHES GUESTBOOK */}
             <BirthdayGuestbook />
 
-            {/* SECTION 10 — FINAL MESSAGE */}
+            {/* SECTION 9 — FINAL MESSAGE */}
             <FinalMessage onReplay={handleReplay} />
           </main>
         </>
