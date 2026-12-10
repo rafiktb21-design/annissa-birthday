@@ -35,7 +35,7 @@ export default function LoadingScreen({ onComplete, progress }: LoadingScreenPro
         <div className="w-16 h-16 rounded-full bg-white border border-[#E8D4B8] shadow-sm flex items-center justify-center">
           <Heart className="w-7 h-7 text-[#D99AA8] fill-[#D99AA8]/20 animate-pulse" />
         </div>
-        <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+        <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
       </div>
 
       {/* Recipient Title */}

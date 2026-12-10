@@ -19,11 +19,11 @@ export default function WelcomeSection() {
       <div className="site-container relative z-10 flex flex-col items-center max-w-2xl">
         {/* Ornamental Top Tag */}
         <div className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#F7DCE5]/60 border border-[#D8B77E]/40 text-[#674A49] mb-6 shadow-xs">
-          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
           <span className="font-quicksand text-xs font-bold tracking-[0.2em] uppercase">
             {cfg.tagline}
           </span>
-          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
         </div>
 
         {/* Heading: Happy 21st Birthday Annisa! */}

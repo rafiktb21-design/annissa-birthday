@@ -174,6 +174,121 @@ export default function FloatingDecorations() {
           ♥
         </motion.div>
       ))}
+
+      {/* 7. Floating Birthday Hat Stickers */}
+      {Array.from({ length: 5 }).map((_, i) => (
+        <motion.div
+          key={`hat-${i}`}
+          initial={{ y: '-15vh', x: 0, rotate: 0, scale: 0.6, opacity: 0 }}
+          animate={{
+            y: '105vh',
+            x: [0, 25, -15, 20, 0],
+            rotate: [0, 15, -10, 20, 0],
+            scale: [0.6, 0.8, 0.7, 0.9, 0.6],
+            opacity: [0, 0.7, 0.7, 0],
+          }}
+          transition={{
+            duration: 18 + (i % 3) * 4,
+            repeat: Infinity,
+            delay: i * 3.5,
+            ease: 'linear',
+          }}
+          style={{
+            position: 'absolute',
+            left: `${(i * 23 + 10) % 85}%`,
+          }}
+          className="w-8 h-8 sm:w-10 sm:h-10 drop-shadow-md"
+        >
+          <img
+            src="/assets/decorations/birthday-hat-sticker.png"
+            alt=""
+            className="w-full h-full object-contain"
+          />
+        </motion.div>
+      ))}
+
+      {/* 8. Floating Gift Boxes */}
+      {Array.from({ length: 4 }).map((_, i) => (
+        <motion.div
+          key={`gift-${i}`}
+          initial={{ y: '105vh', x: 0, rotate: 0, scale: 0.5, opacity: 0 }}
+          animate={{
+            y: '-15vh',
+            x: [0, -20, 15, -10, 0],
+            rotate: [0, -15, 10, -5, 0],
+            scale: [0.5, 0.65, 0.55, 0.7, 0.5],
+            opacity: [0, 0.6, 0.6, 0],
+          }}
+          transition={{
+            duration: 20 + (i % 2) * 5,
+            repeat: Infinity,
+            delay: i * 4.2,
+            ease: 'linear',
+          }}
+          style={{
+            position: 'absolute',
+            left: `${(i * 27 + 8) % 88}%`,
+          }}
+          className="text-2xl sm:text-3xl"
+        >
+          🎁
+        </motion.div>
+      ))}
+
+      {/* 9. Floating Stars */}
+      {Array.from({ length: 5 }).map((_, i) => (
+        <motion.div
+          key={`star-float-${i}`}
+          initial={{ y: '105vh', rotate: 0, scale: 0.4, opacity: 0 }}
+          animate={{
+            y: '-10vh',
+            rotate: 360,
+            scale: [0.4, 0.6, 0.5, 0.4],
+            opacity: [0, 0.5, 0.5, 0],
+          }}
+          transition={{
+            duration: 14 + (i % 3) * 3,
+            repeat: Infinity,
+            delay: i * 2.5,
+            ease: 'linear',
+          }}
+          style={{
+            position: 'absolute',
+            left: `${(i * 19 + 3) % 92}%`,
+          }}
+          className="text-xl sm:text-2xl"
+        >
+          ⭐
+        </motion.div>
+      ))}
+
+      {/* 10. Floating Confetti */}
+      {Array.from({ length: 8 }).map((_, i) => (
+        <motion.div
+          key={`confetti-${i}`}
+          initial={{ y: '-10vh', rotate: 0, opacity: 0 }}
+          animate={{
+            y: '105vh',
+            x: [0, 30, -25, 20, -10, 0],
+            rotate: [0, 180, 360, 540, 720],
+            opacity: [0, 0.7, 0.7, 0.5, 0],
+          }}
+          transition={{
+            duration: 10 + (i % 4) * 2,
+            repeat: Infinity,
+            delay: i * 1.2,
+            ease: 'linear',
+          }}
+          style={{
+            position: 'absolute',
+            left: `${(i * 13 + 2) % 94}%`,
+            width: '8px',
+            height: '12px',
+            background: ['#EFAEBF', '#F6C6B3', '#D8B77E', '#C98299', '#F7DCE5'][i % 5],
+            borderRadius: '2px',
+          }}
+        />
+      ))}
     </div>
   )
 }

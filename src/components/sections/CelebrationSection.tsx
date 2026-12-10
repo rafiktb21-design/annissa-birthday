@@ -215,7 +215,7 @@ export default function CelebrationSection() {
                   onClick={triggerBlowOut}
                   className="inline-flex items-center gap-3 px-8 py-3.5 sm:py-4 rounded-full bg-[#49372F] text-[#FFF9F2] font-poppins text-xs sm:text-sm uppercase tracking-widest font-semibold shadow-xl shadow-[#49372F]/15 border border-[#E8D4B8] cursor-pointer hover:bg-[#3D2C25] transition-all"
                 >
-                  <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+                  <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
                   <span>Tiup Lilin &amp; Make a Wish</span>
                 </motion.button>
 

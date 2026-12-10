@@ -114,11 +114,11 @@ export default function InvitationCover({ isOpen, onOpen }: InvitationCoverProps
               transition={{ delay: 0.3, duration: 0.8 }}
               className="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-[#F7DCE5]/60 border border-[#D8B77E]/50 text-[#674A49] shadow-xs"
             >
-              <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+              <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
               <span className="font-quicksand text-[11px] font-bold tracking-[0.25em] uppercase">
                 {cfg.badge}
               </span>
-              <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+              <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
             </motion.div>
           </div>
 

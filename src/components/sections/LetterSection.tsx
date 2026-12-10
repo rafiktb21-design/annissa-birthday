@@ -126,7 +126,7 @@ export default function LetterSection() {
                   For Annisa
                 </span>
                 <div className="flex items-center gap-1.5 text-[#E8D4B8]">
-                  <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+                  <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
                   <span className="font-poppins text-xs uppercase tracking-widest text-[#49372F]/60">
                     December 11, 2026
                   </span>

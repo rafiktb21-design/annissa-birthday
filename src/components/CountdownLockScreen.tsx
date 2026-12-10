@@ -172,11 +172,11 @@ export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenPro
             transition={{ delay: 0.3, duration: 0.8 }}
             className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#F7DCE5]/70 border border-[#D8B77E]/60 text-[#674A49] shadow-xs"
           >
-            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
             <span className="font-quicksand text-xs font-bold tracking-[0.2em] uppercase">
               COUNTING DOWN
             </span>
-            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+            <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
           </motion.div>
         </div>
 

@@ -159,7 +159,7 @@ export default function FinaleSection({ onReplay }: FinaleSectionProps) {
         >
           <RotateCcw className="w-3.5 h-3.5 text-[#D99AA8]" />
           <span>Replay Journey</span>
-          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-4 h-4 object-contain" />
+          <img src="/assets/decorations/birthday-hat-sticker.png" alt="" className="birthday-hat-icon w-10 h-10 object-contain" />
         </motion.button>
       </div>
     </section>
