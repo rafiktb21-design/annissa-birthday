@@ -5,9 +5,7 @@ import InvitationCover from './components/InvitationCover'
 import WelcomeSection from './components/WelcomeSection'
 import MemoriesGallery from './components/MemoriesGallery'
 import LetterSection from './components/LetterSection'
-import CountdownSection from './components/CountdownSection'
 import CelebrationSection from './components/CelebrationSection'
-import BirthdayMoments from './components/BirthdayMoments'
 import SurpriseGift from './components/SurpriseGift'
 import BirthdayGuestbook from './components/BirthdayGuestbook'
 import FinalMessage from './components/FinalMessage'
@@ -154,10 +152,7 @@ export default function App() {
             {/* SECTION 4 — A LETTER FOR YOU */}
             <LetterSection />
 
-            {/* SECTION 5 — BIRTHDAY COUNTDOWN */}
-            <CountdownSection />
-
-            {/* SECTION 6 — THE BIRTHDAY CELEBRATION */}
+            {/* SECTION 5 — THE BIRTHDAY CELEBRATION */}
             <CelebrationSection />
 
             {/* SECTION 7 — A LITTLE SURPRISE */}
