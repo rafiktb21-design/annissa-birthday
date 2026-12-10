@@ -135,7 +135,7 @@ export default function CoverSection({ onOpenGift }: CoverSectionProps) {
           transition={{ duration: 1.5, delay: 0.9 }}
           className="font-vibes text-2xl sm:text-3xl text-[#D99AA8] mb-12 tracking-wide"
         >
-          For Annissa, with love — Rafi
+          For Annisa, with love — Rafi
         </motion.p>
 
         {/* One Clear CTA: OPEN YOUR GIFT */}

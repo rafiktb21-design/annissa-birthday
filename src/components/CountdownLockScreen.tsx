@@ -10,7 +10,7 @@ interface CountdownLockScreenProps {
 }
 
 // Secret access valid codes (case-insensitive)
-const VALID_CODES = ['1112', 'rafi', 'annissa', '21']
+const VALID_CODES = ['1112', 'rafi', 'annisa', '21']
 
 export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenProps) {
   const { days, hours, minutes, seconds, isExpired } = useCountdown(websiteConfig.targetIsoDate)
@@ -194,11 +194,11 @@ export default function CountdownLockScreen({ onUnlock }: CountdownLockScreenPro
           </p>
 
           <h1 className="font-playfair text-3xl sm:text-4xl font-medium tracking-wide text-[#674A49] mb-1">
-            ANNISSA
+            ANNISA
           </h1>
 
           <p className="font-cormorant italic text-base sm:text-lg text-[#C98299] tracking-wider mb-4">
-            Annissa Nur Fadilah • 21st Birthday
+            Annisa Nur Fadilah • 21st Birthday
           </p>
 
           {/* 4 Compact Countdown Cards */}

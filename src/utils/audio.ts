@@ -1,4 +1,4 @@
-// Web Audio API Procedural Audio Engine for "A Birthday Journey for Annissa"
+// Web Audio API Procedural Audio Engine for "A Birthday Journey for Annisa"
 // Generates an aesthetic, slow, romantic piano & music-box arrangement of "Happy Birthday to You"
 
 class AudioManager {

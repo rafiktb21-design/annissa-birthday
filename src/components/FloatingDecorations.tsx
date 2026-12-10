@@ -17,20 +17,20 @@ export default function FloatingDecorations() {
   }, [])
 
   return (
-    <div className="fixed inset-0 pointer-events-none z-10 overflow-hidden">
+    <div className="fixed inset-0 pointer-events-none z-10 overflow-hidden" aria-hidden="true">
       {/* 1. Side Floral Vines (framing left and right edges softly) */}
       <div className="absolute top-20 left-0 w-10 sm:w-16 h-[80vh] opacity-35 -scale-x-100 hidden sm:block">
         <img
           src="/assets/flowers/floral-side-vine.svg"
           alt=""
-          className="w-full h-full object-contain"
+          className="w-full h-full object-contain animate-float-slow"
         />
       </div>
       <div className="absolute top-20 right-0 w-10 sm:w-16 h-[80vh] opacity-35 hidden sm:block">
         <img
           src="/assets/flowers/floral-side-vine.svg"
           alt=""
-          className="w-full h-full object-contain"
+          className="w-full h-full object-contain animate-float-slow"
         />
       </div>
 
@@ -54,7 +54,7 @@ export default function FloatingDecorations() {
         <img
           src="/assets/decorations/butterfly.svg"
           alt=""
-          className="w-full h-full object-contain animate-pulse"
+          className="w-full h-full object-contain animate-[flutter_0.6s_ease-in-out_infinite]"
         />
       </motion.div>
 
@@ -78,7 +78,7 @@ export default function FloatingDecorations() {
         <img
           src="/assets/decorations/butterfly.svg"
           alt=""
-          className="w-full h-full object-contain animate-pulse"
+          className="w-full h-full object-contain animate-[flutter_0.7s_ease-in-out_infinite]"
         />
       </motion.div>
 
@@ -145,6 +145,34 @@ export default function FloatingDecorations() {
           }}
           className="rounded-full bg-[#D8B77E] blur-[0.6px] shadow-[0_0_8px_#D8B77E]"
         />
+      ))}
+
+      {/* 6. Soft Floating Hearts */}
+      {Array.from({ length: 6 }).map((_, i) => (
+        <motion.div
+          key={`heart-${i}`}
+          initial={{ y: '105vh', x: 0, scale: 0.5, opacity: 0 }}
+          animate={{
+            y: '-15vh',
+            x: [0, 18, -12, 8, 0],
+            scale: [0.5, 0.7, 0.6, 0.8, 0.5],
+            opacity: [0, 0.45, 0.45, 0],
+          }}
+          transition={{
+            duration: 16 + (i % 4) * 3,
+            repeat: Infinity,
+            delay: i * 2.8,
+            ease: 'linear',
+          }}
+          style={{
+            position: 'absolute',
+            left: `${(i * 31 + 5) % 90}%`,
+            fontSize: `${10 + (i % 3) * 4}px`,
+          }}
+          className="text-[#EFAEBF] drop-shadow-sm"
+        >
+          ♥
+        </motion.div>
       ))}
     </div>
   )

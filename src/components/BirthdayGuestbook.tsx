@@ -176,7 +176,7 @@ export default function BirthdayGuestbook() {
             {isFirebaseConfigured ? (
               <span className="inline-flex items-center gap-1.5 text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full font-bold">
                 <Wifi className="w-3 h-3 text-emerald-600 animate-pulse" />
-                Online Real-Time (Firebase)
+                Online Real-Time
               </span>
             ) : (
               <span className="inline-flex items-center gap-1 text-[#674A49]/60 bg-[#F7DCE5]/50 px-2.5 py-0.5 rounded-full">
@@ -209,7 +209,7 @@ export default function BirthdayGuestbook() {
                 rows={3}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Tuliskan harapan dan doa terbaikmu untuk Annissa..."
+                placeholder="Tuliskan harapan dan doa terbaikmu untuk Annisa..."
                 className="w-full px-4 py-3 rounded-xl bg-[#FFF9F5] border border-[#D8B77E]/40 font-dmsans text-sm text-[#594745] placeholder-[#594745]/40 focus:outline-none focus:border-[#C98299] transition-colors resize-none"
               />
             </div>

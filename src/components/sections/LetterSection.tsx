@@ -123,7 +123,7 @@ export default function LetterSection() {
               {/* Header inside Letter */}
               <div className="flex items-center justify-between border-b border-[#E8D4B8]/70 pb-5 mb-8">
                 <span className="font-vibes text-2xl sm:text-3xl text-[#D99AA8]">
-                  For Annissa
+                  For Annisa
                 </span>
                 <div className="flex items-center gap-1.5 text-[#E8D4B8]">
                   <Sparkles className="w-4 h-4 text-[#D99AA8]" />

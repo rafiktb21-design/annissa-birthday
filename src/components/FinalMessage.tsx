@@ -99,7 +99,7 @@ export default function FinalMessage({ onReplay }: FinalMessageProps) {
 
         {/* Footer tiny text with safe bottom margin */}
         <div className="mt-14 pb-12 text-center text-xs font-dmsans text-[#594745]/60">
-          <p>A Birthday Journey for Annissa Nur Fadilah • 21st Birthday</p>
+          <p>A Birthday Journey for Annisa Nur Fadilah • 21st Birthday</p>
           <p className="mt-1 font-quicksand text-[11px] text-[#C98299] font-semibold">Made with all my heart by Rafi</p>
         </div>
       </div>

@@ -24,7 +24,7 @@ export default function App() {
       const params = new URLSearchParams(window.location.search)
       const code = params.get('code') || params.get('pass') || params.get('key')
       const unlock = params.get('unlock') || params.get('bypass')
-      if (saved || unlock === 'true' || ['1112', 'rafi', 'annissa', '21'].includes((code || '').toLowerCase())) {
+      if (saved || unlock === 'true' || ['1112', 'rafi', 'annisa', '21'].includes((code || '').toLowerCase())) {
         return true
       }
     }

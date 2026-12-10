@@ -26,7 +26,7 @@ export default function WelcomeSection() {
           <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
         </div>
 
-        {/* Heading: Happy 21st Birthday Annissa! */}
+        {/* Heading: Happy 21st Birthday Annisa! */}
         <h2 className="font-playfair text-3xl sm:text-5xl md:text-6xl text-[#674A49] font-normal tracking-tight leading-[1.2] mb-3">
           {cfg.title} <br />
           <span className="italic text-[#C98299] font-medium">{cfg.nameHighlight}</span>
@@ -53,7 +53,7 @@ export default function WelcomeSection() {
           <div className="w-[240px] h-[320px] sm:w-[290px] sm:h-[390px] rounded-t-[130px] rounded-b-[30px] overflow-hidden border-2 border-white shadow-inner relative bg-[#FFF6F0]">
             <img
               src={cfg.portraitImage}
-              alt="Annissa Nur Fadilah"
+              alt="Annisa Nur Fadilah"
               className="w-full h-full object-cover object-center filter saturate-[1.05] contrast-[1.02]"
               loading="eager"
             />

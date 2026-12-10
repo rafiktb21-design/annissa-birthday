@@ -87,7 +87,7 @@ export default function LetterSection() {
                 <div className="absolute bottom-4 left-6 flex items-center gap-1.5 opacity-60">
                   <Heart className="w-4 h-4 text-[#C98299] fill-[#C98299]/30" />
                   <span className="font-quicksand text-[11px] font-bold text-[#674A49] tracking-widest">
-                    FOR ANNISSA
+                    FOR ANNISA
                   </span>
                 </div>
 

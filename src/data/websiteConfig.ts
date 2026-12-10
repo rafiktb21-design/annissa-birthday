@@ -18,9 +18,9 @@ export interface GuestbookWish {
 
 export const websiteConfig = {
   // Identities
-  websiteTitle: "A Birthday Journey for Annissa",
-  recipientFullName: "Annissa Nur Fadilah",
-  recipientShortName: "Annissa",
+  websiteTitle: "A Birthday Journey for Annisa",
+  recipientFullName: "Annisa Nur Fadilah",
+  recipientShortName: "Annisa",
   senderFullName: "Rafi Ramadhani",
   senderShortName: "Rafi",
   birthDate: "11 December 2005",
@@ -32,8 +32,8 @@ export const websiteConfig = {
   cover: {
     badge: "A LITTLE CELEBRATION",
     forText: "FOR",
-    name: "ANNISSA",
-    fullName: "Annissa Nur Fadilah",
+    name: "ANNISA",
+    fullName: "Annisa Nur Fadilah",
     date: "11 DECEMBER 2026",
     subtitle: "A special little world made just for you.",
     openButtonText: "BUKA UNDANGAN",
@@ -45,11 +45,11 @@ export const websiteConfig = {
   welcome: {
     tagline: "A SPECIAL MILESTONE",
     title: "Happy 21st Birthday",
-    nameHighlight: "Annissa!",
+    nameHighlight: "Annisa!",
     quote: "Hari ini adalah perayaan untuk seseorang yang membuat hari-hari biasa terasa jauh lebih indah.",
     englishQuote: "Today is all about celebrating someone who makes ordinary days feel a little more beautiful.",
     dateBadge: "11 . 12 . 2026",
-    portraitImage: "/assets/photos/memory-01.jpg",
+    portraitImage: "/assets/photos/portrait-main.jpg",
   },
 
   // Section 3: Our Memories (Scrapbook Gallery)
@@ -60,55 +60,55 @@ export const websiteConfig = {
     {
       id: 1,
       image: "/assets/photos/memory-01.jpg",
-      title: "Under the Starlit Sky",
-      date: "11 Des 2024",
-      caption: "Melihat senyummu di bawah temaram bintang, menyadari betapa berharganya kehadiranmu dalam hidupku.",
-      location: "Under the Milky Way",
+      title: "Sweet Moments Together",
+      date: "10 Okt 2026",
+      caption: "Momen manis bersamamu di tempat favorit, mengabadikan senyum indah yang selalu membuat hariku berharga.",
+      location: "Hoffman Lane",
       rotation: -2,
     },
     {
       id: 2,
       image: "/assets/photos/memory-02.jpg",
-      title: "Spring Blossom Walk",
-      date: "14 Apr 2025",
-      caption: "Caramu tertawa selalu punya keajaiban untuk membuat hari yang biasa mekar seindah bunga musim semi.",
-      location: "Blossom Garden",
+      title: "Beautiful Day Together",
+      date: "31 Okt 2026",
+      caption: "Hari yang indah di Paray Hills, setiap langkah bersamamu terasa seperti petualangan yang tak terlupakan.",
+      location: "Paray Hills",
       rotation: 2.5,
     },
     {
       id: 3,
       image: "/assets/photos/memory-03.jpg",
-      title: "Twilight by the Ocean",
-      date: "20 Jul 2025",
-      caption: "Menatap senja emas bersamamu—waktu seakan melambat dan dunia terasa begitu damai.",
-      location: "Golden Coast",
+      title: "Delicious Moments",
+      date: "4 Okt 2026",
+      caption: "Menikmati hidangan lezat bersamamu, setiap suapan terasa lebih istimewa saat berbagi dengan orang tersayang.",
+      location: "Shaburi",
       rotation: -1.5,
     },
     {
       id: 4,
       image: "/assets/photos/memory-04.jpg",
-      title: "Warm Cafe Conversations",
-      date: "08 Okt 2025",
-      caption: "Secangkir kopi hangat dan obrolan kecil yang tak pernah habis, penuh tawa sederhana yang menenangkan.",
-      location: "Cozy Corner",
+      title: "City Moments Together",
+      date: "5 Okt 2026",
+      caption: "Momen spesial di tengah kesibukan kota, selalu menyempatkan waktu untuk tersenyum bersamamu.",
+      location: "Kantor ASDP Jakarta Pusat",
       rotation: 2,
     },
     {
       id: 5,
       image: "/assets/photos/memory-05.jpg",
-      title: "Festival of Floating Lanterns",
-      date: "18 Nov 2025",
-      caption: "Menerbangkan lampion ke langit malam, membawa satu doa tulus yang selalu kutitipkan untukmu.",
-      location: "Tranquil Lake",
+      title: "Warm Coffee Moments",
+      date: "18 Mei 2026",
+      caption: "Menikmati hangatnya kopi dan obrolan ringan bersamamu, momen sederhana yang selalu menenangkan hati.",
+      location: "Koat Coffee",
       rotation: -2.5,
     },
     {
       id: 6,
       image: "/assets/photos/memory-06.jpg",
-      title: "A Promise for Tomorrow",
-      date: "11 Des 2026",
-      caption: "Merayakan langkah barumu dan setiap tahun indah di depan sana. Aku berjanji akan selalu ada di sampingmu.",
-      location: "Infinite Horizon",
+      title: "Warmth at Home",
+      date: "27 Mei 2026",
+      caption: "Kehangatan dan kebersamaan yang tulus di rumah, momen berharga yang akan selalu kusimpan di hati.",
+      location: "Rumah Ibuk",
       rotation: 1.5,
     },
   ] as MemoryItem[],
@@ -117,7 +117,7 @@ export const websiteConfig = {
   loveLetter: {
     heading: "A Letter for You",
     subtitle: "Folded with love, written just for you.",
-    greeting: "Dear Annissa,",
+    greeting: "Dear Annisa,",
     paragraphs: [
       "Happy 21st Birthday, my favorite person.",
       "Di hari istimewamu ini, aku cuma ingin kamu tahu betapa bersyukurnya aku bisa memilikimu dalam hidupku.",
@@ -142,10 +142,10 @@ export const websiteConfig = {
   celebration: {
     heading: "The Birthday Celebration",
     subtitle: "Make a wish and blow the candles together ✨",
-    cakeMessage: "Happy 21st Birthday Annissa",
+    cakeMessage: "Happy 21st Birthday Annisa",
     wishButtonText: "TIUP LILIN & MAKE A WISH 🎂",
     wishedTitle: "Semoga Semua Mimpimu Terwujud! ✨",
-    wishedMessage: "May all your sweetest dreams and secret prayers come true, Annissa! You deserve all the love this world can give.",
+    wishedMessage: "May all your sweetest dreams and secret prayers come true, Annisa! You deserve all the love this world can give.",
   },
 
   // Section 7: Birthday Moments Storytelling
@@ -177,26 +177,26 @@ export const websiteConfig = {
   // Section 9: Guestbook / Birthday Wishes
   guestbook: {
     heading: "Birthday Wishes",
-    subtitle: "Kirimkan doa dan ucapan hangat untuk Annissa",
+    subtitle: "Kirimkan doa dan ucapan hangat untuk Annisa",
     initialWishes: [
       {
         id: "1",
         name: "Rafi Ramadhani",
-        message: "Selamat ulang tahun yang ke-21, Annissa! Semoga selalu sehat, bahagia, dan semua yang kamu cita-citakan tercapai dengan indah. Aku akan selalu bangga dan mendukungmu. 💖✨",
+        message: "Selamat ulang tahun yang ke-21, Annisa! Semoga selalu sehat, bahagia, dan semua yang kamu cita-citakan tercapai dengan indah. Aku akan selalu bangga dan mendukungmu. 💖✨",
         emoji: "💖",
         timestamp: "11 Des 2026 • 00:01"
       },
       {
         id: "2",
         name: "Sahabat Tersayang",
-        message: "Happy Birthday Caa! Welcome to 21 club! Makin bersinar, makin sukses kuliah dan karirnya, tetap jadi Annissa yang hangat dan ceria yaa! 🌸🎂",
+        message: "Happy Birthday Caa! Welcome to 21 club! Makin bersinar, makin sukses kuliah dan karirnya, tetap jadi Annisa yang hangat dan ceria yaa! 🌸🎂",
         emoji: "🎂",
         timestamp: "11 Des 2026 • 07:15"
       },
       {
         id: "3",
         name: "Keluarga Hangat",
-        message: "Barakallah fii umrik Annissa sayang. Semoga berkah usianya, selalu dalam lindungan-Nya, dan terus menjadi kebanggaan keluarga tercinta. 🌟🤍",
+        message: "Barakallah fii umrik Annisa sayang. Semoga berkah usianya, selalu dalam lindungan-Nya, dan terus menjadi kebanggaan keluarga tercinta. 🌟🤍",
         emoji: "✨",
         timestamp: "11 Des 2026 • 08:30"
       }
@@ -215,13 +215,13 @@ export const websiteConfig = {
 
   // Backwards compatibility aliases for older scenes
   finalMessage: "I LOVE YOU",
-  recipientName: "Annissa Nur Fadilah",
+  recipientName: "Annisa Nur Fadilah",
   introTitle: "To Someone Special",
   introSubtitle: "A little journey made with love, just for you.",
   birthdayDate: "11 December",
-  birthdayMessage: "Happy 21st Birthday, Annissa!",
+  birthdayMessage: "Happy 21st Birthday, Annisa!",
   birthdaySubtitle: "Today is all about celebrating someone who makes ordinary days feel a little more beautiful.",
-  wishedMessage: "May all your sweetest wishes come true, Annissa! 🎂✨",
+  wishedMessage: "May all your sweetest wishes come true, Annisa! 🎂✨",
   finalSubtitle: "And that's not the end of our story...",
   signatureText: "Made with love by Rafi.",
   replayButtonText: "✦ REPLAY OUR JOURNEY ✦",
