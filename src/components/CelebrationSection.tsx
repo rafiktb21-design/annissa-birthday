@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import confetti from 'canvas-confetti'
-import { Sparkles, Heart, Wand2 } from 'lucide-react'
+import { Flower2, Heart } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 import { audio } from '../utils/audio'
 
@@ -80,11 +80,11 @@ export default function CelebrationSection() {
 
         {/* Section Tag */}
         <div className="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-[#F7DCE5]/70 border border-[#D8B77E]/50 text-[#674A49] mb-4">
-          <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
+          <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
           <span className="font-quicksand text-xs font-bold tracking-[0.2em] uppercase">
             Celebration
           </span>
-          <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
+          <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
         </div>
 
         <h2 className="font-playfair text-3xl sm:text-5xl text-[#674A49] font-normal mb-2">
@@ -222,7 +222,7 @@ export default function CelebrationSection() {
                 onClick={handleMakeAWish}
                 className="px-8 py-3.5 rounded-full bg-gradient-to-r from-[#C98299] to-[#A25B72] text-[#FFF9F5] font-quicksand text-xs sm:text-sm font-bold tracking-[0.2em] uppercase shadow-lg shadow-[#C98299]/30 border border-[#D8B77E]/60 flex items-center gap-2.5 cursor-pointer hover:brightness-105"
               >
-                <Wand2 className="w-4 h-4 text-[#D8B77E]" />
+                <Flower2 className="w-4 h-4 text-[#D8B77E]" />
                 <span>{cfg.wishButtonText}</span>
               </motion.button>
             ) : (

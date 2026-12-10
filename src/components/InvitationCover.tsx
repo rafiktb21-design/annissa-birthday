@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Sparkles, Heart, MailOpen } from 'lucide-react'
+import { Flower2, Heart, MailOpen } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 import { audio } from '../utils/audio'
 
@@ -114,11 +114,11 @@ export default function InvitationCover({ isOpen, onOpen }: InvitationCoverProps
               transition={{ delay: 0.3, duration: 0.8 }}
               className="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-[#F7DCE5]/60 border border-[#D8B77E]/50 text-[#674A49] shadow-xs"
             >
-              <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
+              <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
               <span className="font-quicksand text-[11px] font-bold tracking-[0.25em] uppercase">
                 {cfg.badge}
               </span>
-              <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
+              <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
             </motion.div>
           </div>
 

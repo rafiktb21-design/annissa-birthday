@@ -122,7 +122,7 @@ export default function FloatingDecorations() {
         </motion.div>
       ))}
 
-      {/* 5. Golden Twinkle Fairy Dust / Sparkles */}
+      {/* 5. Golden Twinkle Fairy Dust / Flower2 */}
       {Array.from({ length: 10 }).map((_, i) => (
         <motion.div
           key={`star-${i}`}

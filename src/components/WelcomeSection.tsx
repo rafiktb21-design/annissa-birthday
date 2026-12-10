@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { Sparkles, Heart, Calendar } from 'lucide-react'
+import { Flower2, Heart, Calendar } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 
 export default function WelcomeSection() {
@@ -19,11 +19,11 @@ export default function WelcomeSection() {
       <div className="site-container relative z-10 flex flex-col items-center max-w-2xl">
         {/* Ornamental Top Tag */}
         <div className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#F7DCE5]/60 border border-[#D8B77E]/40 text-[#674A49] mb-6 shadow-xs">
-          <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
+          <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
           <span className="font-quicksand text-xs font-bold tracking-[0.2em] uppercase">
             {cfg.tagline}
           </span>
-          <Sparkles className="w-3.5 h-3.5 text-[#C98299]" />
+          <Flower2 className="w-3.5 h-3.5 text-[#C98299]" />
         </div>
 
         {/* Heading: Happy 21st Birthday Annisa! */}

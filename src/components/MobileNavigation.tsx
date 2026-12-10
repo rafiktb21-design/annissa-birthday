@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { Sparkles, Heart, Image as ImageIcon, Mail, Cake, MessageSquare } from 'lucide-react'
+import { Flower2, Heart, Image as ImageIcon, Mail, Cake, MessageSquare } from 'lucide-react'
 
 interface MobileNavigationProps {
   onNavigate: (sectionId: string) => void

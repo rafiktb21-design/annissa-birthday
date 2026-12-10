@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Canvas } from '@react-three/fiber'
 import { Environment, OrbitControls } from '@react-three/drei'
 import confetti from 'canvas-confetti'
-import { Sparkles, Mic, MicOff, Gift } from 'lucide-react'
+import { Flower2, Mic, MicOff, Gift } from 'lucide-react'
 import CelebrationCake3D from '../../three/CelebrationCake3D'
 import { websiteConfig } from '../../data/websiteConfig'
 import { audio } from '../../utils/audio'
@@ -215,7 +215,7 @@ export default function CelebrationSection() {
                   onClick={triggerBlowOut}
                   className="inline-flex items-center gap-3 px-8 py-3.5 sm:py-4 rounded-full bg-[#49372F] text-[#FFF9F2] font-poppins text-xs sm:text-sm uppercase tracking-widest font-semibold shadow-xl shadow-[#49372F]/15 border border-[#E8D4B8] cursor-pointer hover:bg-[#3D2C25] transition-all"
                 >
-                  <Sparkles className="w-4 h-4 text-[#D99AA8]" />
+                  <Flower2 className="w-4 h-4 text-[#D99AA8]" />
                   <span>Tiup Lilin &amp; Make a Wish</span>
                 </motion.button>
 

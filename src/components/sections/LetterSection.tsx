@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Heart, Sparkles, MailOpen } from 'lucide-react'
+import { Heart, Flower2, MailOpen } from 'lucide-react'
 import { websiteConfig } from '../../data/websiteConfig'
 import { audio } from '../../utils/audio'
 
@@ -126,7 +126,7 @@ export default function LetterSection() {
                   For Annisa
                 </span>
                 <div className="flex items-center gap-1.5 text-[#E8D4B8]">
-                  <Sparkles className="w-4 h-4 text-[#D99AA8]" />
+                  <Flower2 className="w-4 h-4 text-[#D99AA8]" />
                   <span className="font-poppins text-xs uppercase tracking-widest text-[#49372F]/60">
                     December 11, 2026
                   </span>

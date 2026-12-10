@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { websiteConfig } from '../data/websiteConfig'
 import type { MemoryItem } from '../data/websiteConfig'
-import { Sparkles, Heart, X, Cake, Flame, Mic, MicOff, Wind, ChevronLeft, ChevronRight } from 'lucide-react'
+import { Flower2, Heart, X, Cake, Flame, Mic, MicOff, Wind, ChevronLeft, ChevronRight } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import RomanticHandwrittenLetter from './RomanticHandwrittenLetter'
 
@@ -95,11 +95,11 @@ export default function CinematicOverlays({
             transition={{ duration: 1.2, ease: 'easeOut' }}
             className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/70 border border-[#F8B8CC]/60 backdrop-blur-md mb-6 shadow-lg shadow-[#E989AC]/15"
           >
-            <Sparkles className="w-4 h-4 text-[#F5D58A] animate-spin" style={{ animationDuration: '6s' }} />
+            <Flower2 className="w-4 h-4 text-[#F5D58A] animate-spin" style={{ animationDuration: '6s' }} />
             <span className="font-vibes text-2xl md:text-3xl text-[#E989AC]">
               {websiteConfig.introTitle}
             </span>
-            <Sparkles className="w-4 h-4 text-[#F5D58A] animate-spin" style={{ animationDuration: '6s' }} />
+            <Flower2 className="w-4 h-4 text-[#F5D58A] animate-spin" style={{ animationDuration: '6s' }} />
           </motion.div>
 
           {/* Name: ANISSA NUR FADILAH */}
@@ -135,9 +135,9 @@ export default function CinematicOverlays({
               boxShadow: '0 10px 30px rgba(233, 137, 172, 0.35)',
             }}
           >
-            <Sparkles className="w-4 h-4 text-[#E989AC]" />
+            <Flower2 className="w-4 h-4 text-[#E989AC]" />
             <span className="relative z-10 font-bold tracking-widest text-[#381827]">START OUR JOURNEY</span>
-            <Sparkles className="w-4 h-4 text-[#E989AC]" />
+            <Flower2 className="w-4 h-4 text-[#E989AC]" />
           </motion.button>
 
           <div className="mt-8 flex items-center justify-center gap-2 text-[#704856]/80 text-xs font-poppins font-medium">
@@ -234,7 +234,7 @@ export default function CinematicOverlays({
                 </>
               ) : (
                 <>
-                  <Sparkles className="w-4 h-4 text-[#D9B77E] animate-spin" />
+                  <Flower2 className="w-4 h-4 text-[#D9B77E] animate-spin" />
                   <span>Relight Candles 🔥</span>
                 </>
               )}
@@ -500,9 +500,9 @@ export default function CinematicOverlays({
               boxShadow: '0 10px 30px rgba(233, 137, 172, 0.4)',
             }}
           >
-            <Sparkles className="w-4 h-4 text-[#E989AC]" />
+            <Flower2 className="w-4 h-4 text-[#E989AC]" />
             <span className="relative z-10 font-bold">{websiteConfig.replayButtonText}</span>
-            <Sparkles className="w-4 h-4 text-[#E989AC]" />
+            <Flower2 className="w-4 h-4 text-[#E989AC]" />
           </button>
         </div>
       </div>

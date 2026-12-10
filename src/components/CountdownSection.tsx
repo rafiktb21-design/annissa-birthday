@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { Sparkles, Calendar, Clock, PartyPopper } from 'lucide-react'
+import { Flower2, Calendar, Clock, PartyPopper } from 'lucide-react'
 import { websiteConfig } from '../data/websiteConfig'
 import { useCountdown } from '../hooks/useCountdown'
 
