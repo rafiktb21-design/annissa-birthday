@@ -75,8 +75,8 @@ export default function WelcomeSection() {
           </div>
 
           {/* Date Tag Badge */}
-          <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-[#FFFDFB] border border-[#D8B77E] text-[#674A49] shadow-md z-10">
-            <Calendar className="w-3.5 h-3.5 text-[#C98299]" />
+          <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-[#FFFDFB] border border-[#D8B77E] text-[#674A49] shadow-md z-10 whitespace-nowrap">
+            <Calendar className="w-3.5 h-3.5 text-[#C98299] shrink-0" />
             <span className="font-quicksand text-xs font-bold tracking-widest">
               {cfg.dateBadge}
             </span>
