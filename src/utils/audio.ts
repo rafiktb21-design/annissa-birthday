@@ -1,4 +1,6 @@
-// Web Audio API Procedural Audio Engine for "A Birthday Journey for Annisa"
+// Birthday Invitation - Annisa Nur Fadilah
+// Created with love by Rafi Ramadhani
+// Last updated: December 12, 2026
 // Generates an aesthetic, slow, romantic piano & music-box arrangement of "Happy Birthday to You"
 
 class AudioManager {
